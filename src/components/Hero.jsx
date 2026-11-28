@@ -12,8 +12,8 @@ export default function Hero() {
         </p>
 
         <form className="mt-6 flex gap-2">
-          <label htmlFor="buscar" className="sr-only">Buscar en la wiki</label>
-          <input id="buscar" type="search" placeholder="Buscar..."
+          <label htmlFor="searchBar" className="sr-only">Buscar en la wiki</label>
+          <input id="searchBar" type="search" placeholder="Buscar..."
             className="w-full rounded-full border-2 bg-transparent px-4 py-3"/>
           <button className="cursor-pointer rounded-full bg-sombrero px-5 font-bold text-tinta">
             Buscar
@@ -23,7 +23,7 @@ export default function Hero() {
       
       <div className="mx-auto w-full max-w-sm rounded-2xl border-2 p-6 text-center shadow-sello">
         <p className="font-pirata text-5xl">SE BUSCA</p>
-        <p className="my-4 text-8xl">🏴‍☠️</p>
+        <p className="my-4 text-8xl"></p>
         <p className="text-xl font-bold">Tu próxima búsqueda</p>
         <p className="mt-2 text-2xl font-bold text-coral dark:text-sombrero">฿ 3.000.000.000</p>
       </div>
