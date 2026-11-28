@@ -1,14 +1,13 @@
-import { useState } from 'react'
-import './App.css'
-
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <main className="min-h-screen bg-slate-100">
-      <h1 className="p-8 text-center text-3xl front-bold">
-        Grimmorio Funciona
-      </h1>
+    <main className="mx-auto max-w-3x1 p-8">
+      <div className="flex items-center justify-between">
+        <h1 className="font-pirata text-5x1">Log Pose</h1>
+      </div>
+      <article className="mt-8 rounded-2x1 border-2 p-6 shadow-sello">
+        <p className="text-tinta/80 dark:text-espuma/80">Luffy</p>
+        <p className="text-2xl font-bold text-coral dark:text-sombrero">3.000.000$</p>
+      </article>
     </main>
   )
 }

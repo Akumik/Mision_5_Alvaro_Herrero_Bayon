@@ -1,1 +1,14 @@
 @import "tailwindcss";
+
+@theme {
+  --font-pirata: "Pirata One", serif;
+
+  --color-papel: #fbf3e0;   
+  --color-tinta: #2b1d0e;   
+  --color-noche: #0b1626;   
+  --color-espuma: #eaf2fb;  
+  --color-sombrero: #f4c542;
+  --color-coral: #b3261e;
+
+  --shadow-sello: 4px 4px 0 0 currentColor;
+}
