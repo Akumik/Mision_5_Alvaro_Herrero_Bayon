@@ -11,11 +11,11 @@ export default function Hero() {
           Piratas, frutas del diablo, islas y barcos de la Grand Line en una sola wiki.
         </p>
 
-        <form className="mt-6 flex gap-2">
+        <form onSubmit={(e) => e.preventDefault()} className="mt-6 flex gap-2">
           <label htmlFor="searchBar" className="sr-only">Buscar en la wiki</label>
           <input id="searchBar" type="search" placeholder="Buscar..."
             className="w-full rounded-full border-2 bg-transparent px-4 py-3"/>
-          <button className="cursor-pointer rounded-full bg-sombrero px-5 font-bold text-tinta">
+          <button type="button" className="cursor-pointer rounded-full bg-sombrero px-5 font-bold text-tinta">
             Buscar
           </button>
         </form>

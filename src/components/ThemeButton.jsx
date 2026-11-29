@@ -7,7 +7,7 @@ export default function ThemeButton(){
     return (
         <button onClick={toggleTheme} aria-label="Cambiar entre claro y oscuro"
         className="size-11 cursor-pointer rounded-full border-2 text-xl">
-            Dark
+            ◐
         </button>
     )
 }
