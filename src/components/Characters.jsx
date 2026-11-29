@@ -19,7 +19,7 @@ export default function Characters() {
         {personajes.map((p) => (
           <article key={p.name} className="rounded-2xl border-2 p-6 text-center shadow-sello">
             <p className="font-pirata text-2xl">SE BUSCA</p>
-            <img src={p.img} alt={`Imagen de ${p.name}`} className="my-3 aspect-square w-full rounded-x1 border-2 object-cover"/>
+            <img src={p.img} alt={`Imagen de ${p.name}`} className="my-3 aspect-square w-full rounded-xl border-2 object-cover"/>
             <h3 className="text-xl font-bold">{p.name}</h3>
             <p className="text-tinta/80 dark:text-espuma/80">{p.rol}</p>
             <p className="mt-2 font-bold text-coral dark:text-sombrero">฿ {p.reward}</p>

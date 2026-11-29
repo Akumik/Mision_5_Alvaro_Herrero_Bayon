@@ -23,7 +23,7 @@ export default function Hero() {
       
       <div className="mx-auto w-full max-w-sm rounded-2xl border-2 p-6 text-center shadow-sello">
         <p className="font-pirata text-5xl">SE BUSCA</p>
-        <img src={banderamugiwara} alt="Bandera Pirata" className="my-4 aspect-square w-full rounded-x1 border-2 object-cover" />
+        <img src={banderamugiwara} alt="Bandera Pirata" className="my-4 aspect-square w-full rounded-xl border-2 object-cover" />
         <p className="text-xl font-bold">Tu próxima búsqueda</p>
         <p className="mt-2 text-2xl font-bold text-coral dark:text-sombrero">฿ 3.000.000.000</p>
       </div>
